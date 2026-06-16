@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --ink: #152033;
+  --muted: #5c6b82;
+  --line: #dce4f0;
+  --blue: #246bfe;
+  --purple: #6d4bf4;
+  --panel: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 16% 12%, rgba(36, 107, 254, 0.22), transparent 28rem),
+    radial-gradient(circle at 84% 0%, rgba(109, 75, 244, 0.18), transparent 30rem),
+    var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+a {
+  color: var(--blue);
+}
+
+.page {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 56px;
+}
+
+.hero {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-icon {
+  width: 92px;
+  height: 92px;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(31, 48, 86, 0.18);
+}
+
+.label {
+  margin: 24px 0 10px;
+  color: var(--purple);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(42px, 8vw, 82px);
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+
+.lead {
+  max-width: 720px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: clamp(20px, 3vw, 30px);
+  line-height: 1.32;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.actions a + a {
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.top-nav a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.content {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(220, 228, 240, 0.9);
+  border-radius: 8px;
+  padding: clamp(24px, 5vw, 48px);
+  box-shadow: 0 20px 70px rgba(26, 39, 68, 0.08);
+}
+
+.legal h1 {
+  font-size: clamp(34px, 6vw, 58px);
+}
+
+h2 {
+  margin: 34px 0 10px;
+  font-size: 24px;
+}
+
+p,
+li {
+  font-size: 18px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+ul {
+  padding-left: 22px;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 24px, 960px);
+    padding-top: 20px;
+  }
+
+  .hero {
+    min-height: 78vh;
+  }
+
+  .app-icon {
+    width: 78px;
+    height: 78px;
+  }
+}
